@@ -1,0 +1,88 @@
+<?php
+return [
+    // General
+    'app_name'          => 'SakayXpress',
+    'tagline'           => 'Travel Smarter with SakayXpress',
+    'welcome_back'      => 'Welcome back!',
+    'logout'            => 'Logout',
+    'save'              => 'Save Changes',
+    'cancel'            => 'Cancel',
+    'delete'            => 'Delete',
+    'edit'              => 'Edit',
+    'add'               => 'Add',
+    'search'            => 'Search',
+    'clear'             => 'Clear',
+    'back_dashboard'    => '← Dashboard',
+    'actions'           => 'Actions',
+    'status'            => 'Status',
+    'loading'           => 'Loading...',
+
+    // Nav
+    'home'              => 'Home',
+    'browse_trips'      => 'Browse Trips',
+    'my_cart'           => 'My Cart',
+    'my_profile'        => 'My Profile',
+    'login'             => 'Login',
+    'register'          => 'Register',
+    'sign_up_free'      => 'Sign Up Free',
+
+    // Dashboard
+    'dashboard'         => 'Dashboard',
+    'analytics'         => 'Analytics',
+    'bookings'          => 'Bookings',
+    'payments'          => 'Payments',
+    'history'           => 'History',
+    'manage_trips'      => 'Manage Trips',
+    'manage_routes'     => 'Manage Routes',
+    'manage_buses'      => 'Manage Buses',
+    'manage_drivers'    => 'Manage Drivers',
+    'manage_users'      => 'Manage Users',
+    'manage_homepage'   => 'Manage Homepage',
+    'profile'           => 'Profile',
+
+    // Booking/Payment
+    'book_seat'         => 'Book a Seat',
+    'select_seat'       => 'Select Your Seat',
+    'confirm_booking'   => 'Confirm Booking',
+    'payment_method'    => 'Payment Method',
+    'upload_proof'      => 'Upload Proof of Payment',
+    'total_amount'      => 'Total Amount',
+    'fare'              => 'Fare',
+    'seat'              => 'Seat',
+    'route'             => 'Route',
+    'departure'         => 'Departure',
+    'booked'            => 'Booked',
+    'available'         => 'Available',
+    'fully_booked'      => 'Fully Booked',
+
+    // Status
+    'paid'              => 'Paid',
+    'unpaid'            => 'Unpaid',
+    'pending'           => 'Pending',
+    'cancelled'         => 'Cancelled',
+    'active'            => 'Active',
+    'inactive'          => 'Inactive',
+    'ontrip'            => 'On Trip',
+    'completed'         => 'Completed',
+
+    // Trip
+    'trip'              => 'Trip',
+    'origin'            => 'Origin',
+    'destination'       => 'Destination',
+    'date'              => 'Date',
+    'time'              => 'Time',
+    'driver'            => 'Driver',
+    'bus'               => 'Bus',
+    'seats_left'        => 'Seats Left',
+    'est_time'          => 'Est. Time',
+
+    // Messages
+    'booking_confirmed' => 'Booking confirmed! View your bookings below.',
+    'profile_updated'   => 'Profile updated!',
+    'invalid_login'     => 'Invalid email or password.',
+    'already_registered'=> 'Email is already registered.',
+    'registration_ok'   => 'Account created! Please log in.',
+    'dark_mode'         => 'Dark Mode',
+    'light_mode'        => 'Light Mode',
+    'language'          => 'Language',
+];

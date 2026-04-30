@@ -1,0 +1,24 @@
+{
+  "name": "midprog",
+  "version": "1.0.0",
+  "description": "**LavaLite** is a lightweight PHP framework designed for developers who want\r **speed, simplicity, and control** — without the bloat.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ronmarasigan/LavaLite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ronmarasigan/LavaLite/issues"
+  },
+  "homepage": "https://github.com/ronmarasigan/LavaLite#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
